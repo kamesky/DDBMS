@@ -84,8 +84,3 @@ npx autocannon -c 20 -d 15 http://localhost:3000/customers/7
 npx autocannon -c 20 -d 15 http://localhost:3000/customers
 npx autocannon -c 20 -d 15 http://localhost:3000/products
 ```
-
-## Dokumen Laporan & Presentasi
-- Laporan Word (Editable): `docs/Laporan_Database_Terdistribusi_NusaMart.docx`
-- Laporan PDF: `docs/Laporan_Database_Terdistribusi_NusaMart.pdf`
-- Slide Presentasi PDF: `docs/Presentasi_Database_Terdistribusi_NusaMart.pdf`
