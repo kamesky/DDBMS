@@ -1,0 +1,18 @@
+{
+  "name": "nusamart-distributed-db",
+  "version": "1.0.0",
+  "description": "Aplikasi Web E-Commerce Berbasis Database Terdistribusi (3-Shard MySQL, 2PC, Saga, Scatter-Gather, Failover & Benchmark)",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "seed": "node src/db/seed.js",
+    "test:e2e": "node scripts/test_e2e_and_failures.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "mysql2": "^3.11.5"
+  },
+  "devDependencies": {
+    "autocannon": "^8.0.0"
+  }
+}
